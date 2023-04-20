@@ -1,1 +1,1 @@
-Welcome to the blockchain-basic wiki!
+[贡献指南](https://github.com/decert-me/blockchain-basic/wiki/%E8%B4%A1%E7%8C%AE%E6%8C%87%E5%8D%97)
